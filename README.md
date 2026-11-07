@@ -33,10 +33,4 @@
 
 <br />
 
-### 📊 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=culcat&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="150" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=culcat&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="150" />
-</p>
